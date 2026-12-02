@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181916">
+  <meta name="description" content="Template portofolio kreatif interaktif dengan eksplorasi 3D. Ganti placeholder dengan profil dan karya Anda.">
+  <title>Studio Anda — Portofolio Interaktif</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23d5fa58'/%3E%3Cpath d='M12 34 24 12 36 34H12Zm8-6h8l-4-8-4 8Z' fill='%23181916'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a href="#" class="brand" aria-label="Studio Anda, beranda"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m18 3 15 27H3L18 3Zm0 12-5 9h10l-5-9Z" fill="currentColor"/></svg><span>studio<span class="brand-dot">.</span>anda<small>PORTOFOLIO DEMO</small></span></a>
+      <nav aria-label="Navigasi utama"><a href="#karya">Karya <span>↗</span></a><a href="#tentang">Tentang</a><a href="#kontak" class="nav-contact">Mari bicara <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></nav>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Ide jadi<br><span>pengalaman.</span></h1>
+          <p>Saya <strong>[Nama Anda]</strong>, desainer &amp; developer yang menghubungkan imajinasi dengan interaksi digital.</p>
+          <a class="button primary" href="#karya">Jelajahi karya <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          <div class="hero-note"><span class="status-dot"></span> Ruang eksplorasi desain, kode, dan sedikit rasa penasaran.</div>
+        </div>
+        <div class="sculpture-wrap">
+          <div class="stage-coordinates" aria-hidden="true"><span>EXPERIMENT / KNOT</span><span id="rotation-label">X 0° · Y 0°</span></div>
+          <div class="stage" id="stage">
+            <div class="stage-orbit" aria-hidden="true"></div>
+            <canvas id="sculpture" width="800" height="800" tabindex="0" role="img" aria-label="Patung simpul 3D interaktif. Seret untuk memutar, gunakan tombol panah saat fokus, atau gulir untuk memperbesar."></canvas>
+            <div class="canvas-fallback" id="canvas-fallback" hidden><div class="fallback-knot" aria-hidden="true"></div><p>WebGL tidak tersedia di browser ini.<br>Anda tetap bisa menjelajahi seluruh portofolio.</p></div>
+            <span class="object-tag" aria-hidden="true">Bentuk tanpa batas.</span>
+          </div>
+          <div class="stage-bottom">
+            <span class="drag-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12V5a2 2 0 0 1 4 0v6-2a2 2 0 0 1 4 0v3-1a2 2 0 0 1 4 0v5c0 4-3 6-6 6h-2c-2 0-3-1-4-2l-5-6a2 2 0 0 1 3-3l2 2Z"/></svg> Seret untuk bermain</span>
+            <div class="object-controls"><div class="swatches" role="group" aria-label="Warna objek"><button class="swatch orange" data-color="orange" aria-label="Warna oranye" aria-pressed="true"></button><button class="swatch silver" data-color="silver" aria-label="Warna perak" aria-pressed="false"></button><button class="swatch lime" data-color="lime" aria-label="Warna hijau limau" aria-pressed="false"></button></div><button id="motion-toggle" class="icon-button" aria-label="Jeda putaran otomatis" aria-pressed="false"><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7V5Z"/></svg></button><button id="reset-view" class="icon-button" aria-label="Atur ulang tampilan 3D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+          </div>
+          <p class="sr-only" id="scene-status" role="status"></p>
+        </div>
+        <a class="scroll-cue" href="#karya"><span>SCROLL UNTUK EKSPLORASI</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-5-5 5 5 5-5"/></svg></a>
+      </section>
+      <div class="discipline-strip" aria-label="Fokus kreatif"><span>Creative development</span><i aria-hidden="true"></i><span>Digital experiences</span><i aria-hidden="true"></i><span>3D exploration</span><i aria-hidden="true"></i><span>Interaction design</span></div>
+      <section id="karya" class="work-section" aria-labelledby="work-title">
+        <div class="section-heading"><h2 id="work-title">Eksplorasi terpilih<span>.</span></h2><p>Contoh konsep. Tempat untuk karya Anda berikutnya.</p></div>
+        <div class="project-grid">
+          <button class="project" data-project="orbit" aria-haspopup="dialog"><div class="project-art orbit-art"><span class="art-label">STUDI IDENTITAS / DEMO</span><div class="orbit-system" aria-hidden="true"><div class="planet"></div><div class="planet-ring ring-one"></div><div class="planet-ring ring-two"></div></div><span class="art-word">orbit®</span><span class="project-open" aria-hidden="true">↗</span></div><div class="project-caption"><h3>Orbit — Identitas dalam gerak</h3><span>Branding · Motion</span></div></button>
+          <button class="project" data-project="form" aria-haspopup="dialog"><div class="project-art form-art"><span class="art-label">STUDI DIGITAL / DEMO</span><div class="stairs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="form-word">a new<br>perspective.</span><span class="project-open" aria-hidden="true">↗</span></div><div class="project-caption"><h3>Forma — Sudut pandang baru</h3><span>Web design · Development</span></div></button>
+        </div>
+      </section>
+      <section id="tentang" class="about-section" aria-labelledby="about-title"><div><h2 id="about-title">Rasa penasaran.<br><span>Tanpa titik akhir.</span></h2><p class="placeholder-label">PROFIL CONTOH — GANTI DENGAN CERITA ANDA</p></div><div class="about-copy"><p>Saya percaya pengalaman digital terbaik dimulai dari pertanyaan sederhana: <em>bagaimana jika?</em></p><p>Di ruang ini, desain bertemu kode. Saya bereksperimen dengan bentuk, gerak, dan teknologi untuk menciptakan sesuatu yang bukan hanya dilihat, tetapi juga dirasakan.</p><ul class="skills" aria-label="Bidang keahlian contoh"><li>UI/UX Design</li><li>Front-end Development</li><li>Creative Coding</li><li>3D &amp; Motion</li></ul></div></section>
+      <section id="kontak" class="contact-section" aria-labelledby="contact-title"><div><h2 id="contact-title">Punya ide menarik?<br><span>Mari wujudkan.</span></h2><p>Ganti kontak contoh di bawah dengan alamat email Anda.</p></div><div class="contact-actions"><button id="copy-email" class="button primary">Salin email contoh <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></svg></button><span id="email-label">[email-anda@example.com]</span><p id="contact-status" class="contact-status" role="status"></p></div></section>
+    </main>
+    <footer><span>© <span id="year">2026</span> [Nama Anda]. Dibuat dengan rasa penasaran.</span><a href="#">Kembali ke atas ↑</a><span>DESAIN, KODE, EKSPLORASI.</span></footer>
+  </div>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><button id="close-dialog" class="dialog-close icon-button" aria-label="Tutup detail proyek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><p class="placeholder-label">PROYEK KONSEP / PLACEHOLDER</p><h2 id="dialog-title"></h2><p id="dialog-description"></p><dl><div><dt>Fokus</dt><dd id="dialog-focus"></dd></div><div><dt>Status</dt><dd>Contoh konsep, belum merupakan proyek klien.</dd></div></dl><p class="dialog-note">Ganti studi ini dengan tujuan, proses, hasil, dan tautan karya asli Anda.</p></dialog>
+  <noscript><p class="noscript-note">Aktifkan JavaScript untuk objek 3D dan detail karya. Profil dan navigasi tetap dapat dibaca.</p></noscript>
+</body>
+</html>
