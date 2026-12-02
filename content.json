@@ -4,7 +4,7 @@
     {
       "date": "2026-12-02",
       "title": "Portofolio 3D Interaktif",
-      "for": "Eksperimen Pribadi",
+      "for": "Portofolio",
       "kind": "Website, WebGL, 3D",
       "about": "Demo portofolio interaktif dengan objek simpul 3D berbasis WebGL. Mendukung rotasi dengan mouse, sentuhan, dan keyboard, zoom, pilihan warna, jeda animasi, serta tampilan responsif. Dibuat dengan HTML, CSS, dan JavaScript tanpa library eksternal; identitas dan dua karya di dalam demo masih berupa placeholder.",
       "url": "/portfolio-3d/"
