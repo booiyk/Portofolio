@@ -77,12 +77,18 @@
   .hero-contact:hover { text-decoration:underline; }
   .hero-progress { position:absolute; left:0; right:0; bottom:0; height:2px; z-index:5; background:transparent; }
   .hero-progress span { display:block; height:100%; width:0; background:var(--so-bone); }
-  .hero-progress span.run { transition:width 1.5s linear; width:100%; }
+  .hero-progress span.run { transition:width 4.5s linear; width:100%; }
   .hero-side {
     position:absolute; left:0; top:50%; transform:translateY(-50%) rotate(180deg);
     writing-mode:vertical-rl; z-index:5; font-size:11px; letter-spacing:.08em;
     color:#fff; mix-blend-mode:difference; white-space:nowrap;
   }
+  .hero-controls {
+    position:absolute; left:50%; bottom:calc(27px + env(safe-area-inset-bottom)); z-index:5;
+    display:flex; gap:10px; transform:translateX(-50%); color:#fff; mix-blend-mode:difference;
+  }
+  .hero-controls button { min-width:32px; padding:2px 5px; font-size:14px; line-height:1.2; }
+  .hero-controls button:hover { text-decoration:underline; }
 
   /* ---------- Panels ---------- */
   .panel {
@@ -220,6 +226,9 @@
   @media (prefers-reduced-motion: reduce) {
     .hero-progress span.run { transition:none; }
   }
+  @media (max-width:600px) {
+    .hero-controls { bottom:calc(56px + env(safe-area-inset-bottom)); }
+  }
 </style>
 </head>
 <body>
@@ -236,6 +245,11 @@
   <div id="slides"></div>
   <div class="hero-side" id="hero-side"></div>
   <button class="hero-caption" id="hero-caption" type="button"></button>
+  <div class="hero-controls" role="group" aria-label="Kontrol karya unggulan">
+    <button id="hero-prev" type="button" aria-label="Karya sebelumnya">←</button>
+    <button id="hero-toggle" type="button" aria-label="Jeda slideshow">Jeda</button>
+    <button id="hero-next" type="button" aria-label="Karya berikutnya">→</button>
+  </div>
   <button class="hero-contact" id="hero-contact" data-open="contact" type="button">Contact</button>
   <div class="hero-progress"><span id="hero-progress"></span></div>
 </main>
@@ -304,6 +318,8 @@
   let currentProjects = [];
   let slideIndex = 0;
   let slideTimer = null;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let heroPaused = reducedMotion.matches;
 
   /* ---------- Hero carousel ---------- */
   function featuredProjects() {
@@ -343,9 +359,14 @@
     const bar = document.getElementById('hero-progress');
     bar.classList.remove('run');
     void bar.offsetWidth;
-    bar.classList.add('run');
+    if (!heroPaused) bar.classList.add('run');
     clearTimeout(slideTimer);
-    slideTimer = setTimeout(() => showSlide(slideIndex + 1), 1500);
+    if (!heroPaused) slideTimer = setTimeout(() => showSlide(slideIndex + 1), 4500);
+    const toggle = document.getElementById('hero-toggle');
+    if (toggle) {
+      toggle.textContent = heroPaused ? 'Play' : 'Jeda';
+      toggle.setAttribute('aria-label', heroPaused ? 'Mulai slideshow' : 'Jeda slideshow');
+    }
   }
 
   /* ---------- Tabel arsip (dipakai di panel Project & di bawah detail) ---------- */
@@ -660,8 +681,20 @@
     if (!wasOpen) openPanel(t.dataset.open);
   }));
   document.querySelector('[data-close]').addEventListener('click', e => { e.preventDefault(); closeAll(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeAll();
+    const target = e.target;
+    const canControlCarousel = !document.querySelector('.panel.open')
+      && !target?.closest?.('button, a, input, textarea, select, video, audio, iframe, [contenteditable="true"]');
+    if (canControlCarousel && e.key === 'ArrowLeft') showSlide(slideIndex - 1);
+    if (canControlCarousel && e.key === 'ArrowRight') showSlide(slideIndex + 1);
+    if (e.key === ' ' && canControlCarousel) { e.preventDefault(); document.getElementById('hero-toggle').click(); }
+  });
   document.getElementById('hero').addEventListener('click', () => showSlide(slideIndex + 1));
+  document.getElementById('hero-prev').addEventListener('click', e => { e.stopPropagation(); showSlide(slideIndex - 1); });
+  document.getElementById('hero-next').addEventListener('click', e => { e.stopPropagation(); showSlide(slideIndex + 1); });
+  document.getElementById('hero-toggle').addEventListener('click', e => { e.stopPropagation(); heroPaused = !heroPaused; showSlide(slideIndex); });
+  reducedMotion.addEventListener?.('change', () => { if (reducedMotion.matches) heroPaused = true; showSlide(slideIndex); });
 
   fetch('content.json', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw 0; return r.json(); })
