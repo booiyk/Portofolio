@@ -108,7 +108,7 @@
 
   /* ---------- Form ---------- */
   function projectItem(p, i) {
-    const d = document.createElement('div'); d.className = 'item';
+    const d = document.createElement('div'); d.className = 'item'; d._orig = p;
     d.innerHTML = '<label>Tanggal</label><input type="date" class="d">' +
       '<label>Nama project</label><input class="t">' +
       '<label>Link website (opsional)</label><input class="u" inputmode="url" autocapitalize="none" placeholder="https://... atau /works/nama-file.jpg">' +
@@ -140,7 +140,7 @@
   function collect() {
     state.name = $('#name').value.trim();
     state.info = $('#info').value;
-    state.projects = [...document.querySelectorAll('#projects .item')].map(el => ({
+    state.projects = [...document.querySelectorAll('#projects .item')].map(el => Object.assign({}, el._orig, {
       date: el.querySelector('.d').value,
       title: el.querySelector('.t').value.trim(),
       url: el.querySelector('.u').value.trim()
@@ -161,7 +161,7 @@
     const keep = { projects: state.projects, contacts: state.contacts };
     const items = [...document.querySelectorAll('#' + list + ' .item')];
     const arr = items.map(el => list === 'projects'
-      ? { date: el.querySelector('.d').value, title: el.querySelector('.t').value.trim(), url: el.querySelector('.u').value.trim() }
+      ? Object.assign({}, el._orig, { date: el.querySelector('.d').value, title: el.querySelector('.t').value.trim(), url: el.querySelector('.u').value.trim() })
       : { label: el.querySelector('.l').value.trim(), url: el.querySelector('.u').value.trim() });
     if (b.dataset.del !== undefined) arr.splice(+b.dataset.del, 1);
     else if (b.dataset.up !== undefined && +b.dataset.up > 0) { const i = +b.dataset.up; [arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]; }
