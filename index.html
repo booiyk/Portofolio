@@ -154,6 +154,9 @@
   .detail-media a { border-bottom:1px solid currentColor; }
   .detail-media .open-link { margin-top:16px; font-size:16px; }
   .detail-media .open-link a:hover { color:#fff; }
+  .detail-case { display:grid; grid-template-columns:1fr 1fr; gap:40px 64px; padding:24px 64px 32px; }
+  .detail-case h3 { font-size:15px; font-weight:500; margin-bottom:10px; }
+  .detail-case p { font-size:19px; line-height:1.45; font-weight:500; max-width:60ch; }
   .detail-archive { margin-top:64px; }
   .detail-archive h2 { font-size:15px; font-weight:500; padding:0 32px 8px; }
   .archive-section { margin-top:56px; }
@@ -223,6 +226,8 @@
     .detail-meta { grid-template-columns:1fr 1fr; gap:24px; padding:0 20px 48px; }
     .detail-meta .yr { text-align:left; }
     .detail-media { padding:0 20px 16px; }
+    .detail-case { grid-template-columns:1fr; gap:28px; padding:16px 20px 24px; }
+    .detail-case p { font-size:16px; }
     .detail-media figure { margin-bottom:32px; }
     #info .info-split { grid-template-columns:1fr; }
     .info-left { display:none; }
@@ -542,6 +547,19 @@
       media.appendChild(open);
     }
     el.appendChild(media);
+
+    if (Array.isArray(p.case) && p.case.length) {
+      const cs = document.createElement('section'); cs.className = 'detail-case';
+      cs.setAttribute('aria-label', 'Studi kasus');
+      p.case.forEach(s => {
+        if (!s || !s.text) return;
+        const b = document.createElement('div');
+        const sh = document.createElement('h3'); sh.textContent = s.heading || '';
+        const sp = document.createElement('p'); sp.textContent = s.text;
+        b.appendChild(sh); b.appendChild(sp); cs.appendChild(b);
+      });
+      el.appendChild(cs);
+    }
 
     const da = document.createElement('div'); da.className = 'detail-archive';
     const dh = document.createElement('h2'); dh.textContent = 'Project Archive'; da.appendChild(dh);

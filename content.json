@@ -23,7 +23,25 @@
       "for": "Propfolio",
       "kind": "Website, Web App",
       "about": "Aplikasi web untuk mencatat pembelian akun/challenge prop firm, biaya tambahan, payout, dan ROI dalam USD. Data tersimpan lokal di IndexedDB browser, tanpa login atau koneksi trading. Ada mode contoh, grafik analisis 6/12 bulan, dan backup JSON. QA: 55 tes unit + 21 skenario e2e lulus.",
-      "url": "/propfolio/"
+      "url": "/propfolio/",
+      "case": [
+        {
+          "heading": "Latar",
+          "text": "Website jurnal buatan sendiri untuk mencatat pembelian akun/challenge prop firm, biaya tambahan, dan payout di satu tempat."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dibuat sendiri: konsep, desain UI, dan pengembangan."
+        },
+        {
+          "heading": "Keputusan desain",
+          "text": "Data hanya disimpan di IndexedDB perangkat, tanpa login dan tanpa koneksi ke akun trading; Content Security Policy memblokir semua request ke luar. Nominal disimpan dalam sen agar ROI tidak meleset karena pembulatan desimal. Mode contoh terpisah dari data asli, dan cek revisi mencegah dua tab saling menimpa."
+        },
+        {
+          "heading": "Hasil",
+          "text": "Ringkasan modal, payout, dan ROI per akun maupun keseluruhan, grafik 6/12 bulan, serta backup JSON yang divalidasi sebelum diimpor. Diuji dengan 55 tes unit dan 21 skenario end-to-end."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
@@ -31,7 +49,25 @@
       "for": "MANSON",
       "kind": "3D, Motion",
       "about": "Animasi 3D interior toko MANSON dibuat di Blender — rak pakaian, dinding merah, dan pencahayaan studio.",
-      "url": "/works/manson-blender.mp4"
+      "url": "/works/manson-blender.mp4",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual. Karya ini kemudian dipajang di pameran lokal kampus."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Toko pakaian fiktif bernama MANSON, terinspirasi dari Marilyn Manson, dengan semangat “Tak ada tempat bagi makhluk lemah.” Palet hitam, abu-abu, dan putih dengan aksen lukisan merah, plafon industrial terbuka, serta lampu LED garis yang tegas."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri sepenuhnya: modeling ruang dan properti, material, pencahayaan, animasi kamera, dan render."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Blender dengan render engine Cycles. Kamera bergerak menyusuri ruang—meja kasir berlogo, rak kaus, dan cermin—agar suasana toko terasa seperti dikunjungi langsung."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
