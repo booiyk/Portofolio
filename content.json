@@ -23,7 +23,25 @@
       "for": "Propfolio",
       "kind": "Website, Web App",
       "about": "Aplikasi web untuk mencatat pembelian akun/challenge prop firm, biaya tambahan, payout, dan ROI dalam USD. Data tersimpan lokal di IndexedDB browser, tanpa login atau koneksi trading. Ada mode contoh, grafik analisis 6/12 bulan, dan backup JSON. QA: 55 tes unit + 21 skenario e2e lulus.",
-      "url": "/propfolio/"
+      "url": "/propfolio/",
+      "case": [
+        {
+          "heading": "Masalah",
+          "text": "Biaya challenge, reset, dan add-on dari beberapa prop firm mudah tercecer, sehingga sulit menjawab pertanyaan sederhana: apakah payout yang masuk sudah menutup modal yang keluar?"
+        },
+        {
+          "heading": "Peran",
+          "text": "Konsep produk, desain UI, dan pengembangan front-end: struktur data, tampilan, grafik, sampai pengujian."
+        },
+        {
+          "heading": "Keputusan desain",
+          "text": "Data hanya disimpan di IndexedDB perangkat, tanpa login dan tanpa koneksi ke akun trading; Content Security Policy memblokir semua request ke luar. Nominal disimpan dalam sen agar ROI tidak meleset karena pembulatan desimal. Mode contoh terpisah dari data asli, dan cek revisi mencegah dua tab saling menimpa."
+        },
+        {
+          "heading": "Hasil",
+          "text": "Ringkasan modal, payout, dan ROI per akun maupun keseluruhan, grafik 6/12 bulan, serta backup JSON yang divalidasi sebelum diimpor. Diuji dengan 55 tes unit dan 21 skenario end-to-end."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
