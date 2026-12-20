@@ -49,7 +49,25 @@
       "for": "MANSON",
       "kind": "3D, Motion",
       "about": "Animasi 3D interior toko MANSON dibuat di Blender — rak pakaian, dinding merah, dan pencahayaan studio.",
-      "url": "/works/manson-blender.mp4"
+      "url": "/works/manson-blender.mp4",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual. Karya ini kemudian dipajang di pameran lokal kampus."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Toko pakaian fiktif bernama MANSON, terinspirasi dari Marilyn Manson, dengan semangat “Tak ada tempat bagi makhluk lemah.” Palet hitam, abu-abu, dan putih dengan aksen lukisan merah, plafon industrial terbuka, serta lampu LED garis yang tegas."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri sepenuhnya: modeling ruang dan properti, material, pencahayaan, animasi kamera, dan render."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Blender dengan render engine Cycles. Kamera bergerak menyusuri ruang—meja kasir berlogo, rak kaus, dan cermin—agar suasana toko terasa seperti dikunjungi langsung."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
