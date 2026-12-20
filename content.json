@@ -26,12 +26,12 @@
       "url": "/propfolio/",
       "case": [
         {
-          "heading": "Masalah",
-          "text": "Biaya challenge, reset, dan add-on dari beberapa prop firm mudah tercecer, sehingga sulit menjawab pertanyaan sederhana: apakah payout yang masuk sudah menutup modal yang keluar?"
+          "heading": "Latar",
+          "text": "Website jurnal buatan sendiri untuk mencatat pembelian akun/challenge prop firm, biaya tambahan, dan payout di satu tempat."
         },
         {
           "heading": "Peran",
-          "text": "Konsep produk, desain UI, dan pengembangan front-end: struktur data, tampilan, grafik, sampai pengujian."
+          "text": "Dibuat sendiri: konsep, desain UI, dan pengembangan."
         },
         {
           "heading": "Keputusan desain",
