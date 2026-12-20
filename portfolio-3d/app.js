@@ -210,10 +210,10 @@ document.querySelector('#copy-email').addEventListener('click', async () => {
   const status = document.querySelector('#contact-status');
   try {
     if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-    await navigator.clipboard.writeText('email-anda@example.com');
-    status.textContent = 'Email contoh disalin. Ganti dengan email asli Anda sebelum publikasi.';
+    await navigator.clipboard.writeText('booiyk1@gmail.com');
+    status.textContent = 'Email disalin.';
   } catch {
-    status.textContent = 'Salin manual: email-anda@example.com (alamat contoh).';
+    status.textContent = 'Salin manual: booiyk1@gmail.com';
     const range = document.createRange();
     range.selectNodeContents(document.querySelector('#email-label'));
     const selection = window.getSelection();

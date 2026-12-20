@@ -23,7 +23,7 @@
       "for": "Propfolio",
       "kind": "Website, Web App",
       "about": "Aplikasi web untuk mencatat pembelian akun/challenge prop firm, biaya tambahan, payout, dan ROI dalam USD. Data tersimpan lokal di IndexedDB browser, tanpa login atau koneksi trading. Ada mode contoh, grafik analisis 6/12 bulan, dan backup JSON. QA: 55 tes unit + 21 skenario e2e lulus.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/propfolio/"
+      "url": "/propfolio/"
     },
     {
       "date": "2026-11-22",
@@ -31,7 +31,7 @@
       "for": "MANSON",
       "kind": "3D, Motion",
       "about": "Animasi 3D interior toko MANSON dibuat di Blender — rak pakaian, dinding merah, dan pencahayaan studio.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/manson-blender.mp4"
+      "url": "/works/manson-blender.mp4"
     },
     {
       "date": "2026-11-22",
@@ -47,7 +47,7 @@
       "for": "Studio Xryihs",
       "kind": "Ticket, Identity",
       "about": "Desain tiket Opening OldItsGold — tiket VVIP dan Everybody, IDR 50.000.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/olditsgold-ticket.png"
+      "url": "/works/olditsgold-ticket.png"
     },
     {
       "date": "2022-12-29",
@@ -55,7 +55,7 @@
       "for": "Studio Xryihs",
       "kind": "Poster, Art Direction",
       "about": "Poster BASTARD dengan kupu-kupu biru — tipografi besar dan tekstur debu.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/bastard-butterfly.jpg"
+      "url": "/works/bastard-butterfly.jpg"
     },
     {
       "date": "2026-11-22",
@@ -63,7 +63,7 @@
       "for": "PARANOID INC.",
       "kind": "Poster, Art Direction",
       "about": "Poster PARANOID INC. — kupu-kupu dan bentuk wireframe 3D.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/paranoid-butterfly.jpg"
+      "url": "/works/paranoid-butterfly.jpg"
     },
     {
       "date": "2026-11-22",
@@ -71,7 +71,7 @@
       "for": "STUDIO INBRAIN",
       "kind": "Identity, Poster",
       "about": "Identitas STUDIO INBRAIN — bentuk wireframe hijau neon di atas tekstur hitam.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/studio-inbrain.jpg"
+      "url": "/works/studio-inbrain.jpg"
     },
     {
       "date": "2013-10-11",
@@ -79,7 +79,7 @@
       "for": "Dachstock Bern",
       "kind": "Poster",
       "about": "Poster EXTRAWELT Live di Dachstock Bern, 11 Oktober 2013, 23.00.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/extrawelt-poster.jpg"
+      "url": "/works/extrawelt-poster.jpg"
     },
     {
       "date": "2026-10-01",
@@ -87,7 +87,7 @@
       "for": "Propinium",
       "kind": "Certificate",
       "about": "Sertifikat Propinium — Evaluation Completed, 1 Oktober 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/propanium-evaluation-completed-2026-10-01.jpg"
+      "url": "/works/certificates/propanium-evaluation-completed-2026-10-01.jpg"
     },
     {
       "date": "2026-10-01",
@@ -95,7 +95,7 @@
       "for": "Propinium",
       "kind": "Certificate",
       "about": "Sertifikat Propinium — Phase One Completed, 1 Oktober 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/propanium-phase-one-2026-10-01.jpg"
+      "url": "/works/certificates/propanium-phase-one-2026-10-01.jpg"
     },
     {
       "date": "2026-07-08",
@@ -103,7 +103,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase Two Evaluation Stage, 8 Juli 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-two-2026-07-08.jpg"
+      "url": "/works/certificates/fundingpips-phase-two-2026-07-08.jpg"
     },
     {
       "date": "2026-07-08",
@@ -111,7 +111,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 8 Juli 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-07-08-a.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-07-08-a.jpg"
     },
     {
       "date": "2026-07-08",
@@ -119,7 +119,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 8 Juli 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-07-08-b.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-07-08-b.jpg"
     },
     {
       "date": "2026-07-02",
@@ -127,7 +127,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 2 Juli 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-07-02.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-07-02.jpg"
     },
     {
       "date": "2026-06-29",
@@ -135,7 +135,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase Two Evaluation Stage, 29 Juni 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-two-2026-06-29.jpg"
+      "url": "/works/certificates/fundingpips-phase-two-2026-06-29.jpg"
     },
     {
       "date": "2026-06-29",
@@ -143,7 +143,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 29 Juni 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-06-29.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-06-29.jpg"
     },
     {
       "date": "2026-06-23",
@@ -151,7 +151,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 23 Juni 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-06-23.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-06-23.jpg"
     },
     {
       "date": "2026-06-22",
@@ -159,7 +159,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 22 Juni 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-06-22.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-06-22.jpg"
     },
     {
       "date": "2026-06-05",
@@ -167,7 +167,7 @@
       "for": "FundedNext Futures",
       "kind": "Certificate",
       "about": "Sertifikat FundedNext Futures — Rising Trader, Futures Legacy Challenge $25K, 5 Juni 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundednext-rising-trader-2026-06-05.pdf"
+      "url": "/works/certificates/fundednext-rising-trader-2026-06-05.pdf"
     },
     {
       "date": "2026-04-21",
@@ -175,7 +175,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 21 April 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-04-21.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-04-21.jpg"
     },
     {
       "date": "2026-01-12",
@@ -183,7 +183,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase Two Evaluation Stage, 12 Januari 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-two-2026-01-12.jpg"
+      "url": "/works/certificates/fundingpips-phase-two-2026-01-12.jpg"
     },
     {
       "date": "2026-01-09",
@@ -191,7 +191,7 @@
       "for": "FundingPips",
       "kind": "Certificate",
       "about": "Sertifikat FundingPips — Phase One Evaluation Stage, 9 Januari 2026.",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/fundingpips-phase-one-2026-01-09.jpg"
+      "url": "/works/certificates/fundingpips-phase-one-2026-01-09.jpg"
     },
     {
       "date": "2026-01-01",
@@ -199,7 +199,7 @@
       "for": "Maven Trading Group",
       "kind": "Certificate",
       "about": "Sertifikat Maven Trading Group — Funded Trader, lulus funding evaluation challenge (tanggal di sertifikat tidak tercantum; LinkedIn mencatat Jan 2026).",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/maven-funded-trader.png"
+      "url": "/works/certificates/maven-funded-trader.png"
     },
     {
       "date": "2026-02-04",
@@ -207,7 +207,7 @@
       "for": "CME Group Institute",
       "kind": "Certificate",
       "about": "Sertifikat CME Group Institute — Course Completion, 4 Februari 2026. Nama kursus dari judul file PDF (tidak tercantum di halaman sertifikat).",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/cme-a-look-at-fx-efp-2026-02-04.pdf"
+      "url": "/works/certificates/cme-a-look-at-fx-efp-2026-02-04.pdf"
     },
     {
       "date": "2026-02-04",
@@ -215,7 +215,7 @@
       "for": "CME Group Institute",
       "kind": "Certificate",
       "about": "Sertifikat CME Group Institute — Course Completion, 4 Februari 2026. Nama kursus dari judul file PDF (tidak tercantum di halaman sertifikat).",
-      "url": "https://portofolio-tawny-three-79.vercel.app/works/certificates/cme-trader-tips-2026-02-04.pdf"
+      "url": "/works/certificates/cme-trader-tips-2026-02-04.pdf"
     }
   ],
   "info": "Mahasiswa S1 Desain Komunikasi Visual, Universitas Catur Insan Cendekia (2021-sekarang). Latar belakang desain grafis, desain 3D, dan desain UI. Memahami AI, blockchain, dan crypto. Tools: Figma, Blender, Adobe Illustrator, Adobe Photoshop, Canva. Trader di FundingPips (Jan 2026-sekarang), QC Manager di PT DAC Indonesia (Des 2025-Jan 2026).",

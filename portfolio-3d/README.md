@@ -1,6 +1,6 @@
 # Portfolio 3D
 
-Template portofolio responsif berbahasa Indonesia, tanpa dependency eksternal.
+Demo portofolio 3D responsif berbahasa Indonesia, tanpa dependency eksternal.
 
 ## Jalankan
 
@@ -14,12 +14,10 @@ Gunakan server HTTP karena JavaScript memakai ES modules; jangan membuka index.h
 - `npm run check`: periksa sintaks JavaScript.
 - Tidak ada proses build; HTML, CSS, dan JavaScript dapat langsung dihosting sebagai situs statis.
 
-## Konten yang perlu diganti
+## Konten
 
-- `[Nama Anda]`, `studio.anda`, serta paragraf profil pada index.html.
-- Dua proyek konsep berlabel demo; detailnya terdapat pada objek `projects` di app.js.
-- Alamat contoh `email-anda@example.com` di index.html dan app.js.
-- Keahlian dan metadata halaman sesuai profil asli.
+- Nama dan email sudah diisi dengan data Adrian Fikri Fahrezi.
+- Paragraf profil, daftar keahlian, dan dua proyek konsep (objek `projects` di app.js) masih berupa contoh berlabel demo.
 
 ## Interaksi
 
