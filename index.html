@@ -6,6 +6,12 @@
 <title>Adrian Fikri Fahrezi</title>
 <meta name="description" content="Portofolio Adrian Fikri Fahrezi — desain grafis, 3D, UI & web.">
 <meta name="theme-color" content="#0f0e0c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Adrian Fikri Fahrezi">
+<meta property="og:title" content="Adrian Fikri Fahrezi — Portfolio">
+<meta property="og:description" content="Portofolio Adrian Fikri Fahrezi — desain grafis, 3D, UI & web.">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -265,7 +271,7 @@
     name: "Adrian Fikri Fahrezi",
     projects: [
       {"date": "2026-12-02", "title": "Portofolio 3D Interaktif", "for": "Portofolio", "kind": "Website, WebGL, 3D", "about": "Demo portofolio interaktif dengan objek simpul 3D berbasis WebGL. Mendukung rotasi dengan mouse, sentuhan, dan keyboard, zoom, pilihan warna, jeda animasi, serta tampilan responsif. Dibuat dengan HTML, CSS, dan JavaScript tanpa library eksternal; identitas dan dua karya di dalam demo masih berupa placeholder.", "url": "/portfolio-3d/"},
-      { date: "2026-11-22", title: "MANSON — Blender 3D", for: "MANSON", kind: "3D, Motion", url: "works/manson-blender.mp4" },
+      { date: "2026-11-22", title: "MANSON — Blender 3D", for: "MANSON", kind: "3D, Motion", url: "/works/manson-blender.mp4" },
       { date: "2026-11-22", title: "Héritiers du Vide", for: "Héritiers du Vide", kind: "Website", url: "https://x-official.vercel.app/" }
     ],
     info: "Mahasiswa S1 Desain Komunikasi Visual.",
@@ -556,7 +562,7 @@
     const split = document.createElement('div'); split.className = 'info-split';
     const left = document.createElement('div'); left.className = 'info-left';
     const v = document.createElement('video');
-    v.src = 'video.mp4'; v.autoplay = true; v.muted = true; v.loop = true; v.playsInline = true;
+    v.src = '/video.mp4'; v.setAttribute('aria-hidden', 'true'); v.autoplay = true; v.muted = true; v.loop = true; v.playsInline = true;
     left.appendChild(v);
     split.appendChild(left);
     const right = document.createElement('div'); right.className = 'info-right';

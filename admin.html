@@ -111,7 +111,7 @@
     const d = document.createElement('div'); d.className = 'item';
     d.innerHTML = '<label>Tanggal</label><input type="date" class="d">' +
       '<label>Nama project</label><input class="t">' +
-      '<label>Link website (opsional)</label><input class="u" inputmode="url" autocapitalize="none" placeholder="https://...">' +
+      '<label>Link website (opsional)</label><input class="u" inputmode="url" autocapitalize="none" placeholder="https://... atau /works/nama-file.jpg">' +
       '<div class="actions"><button type="button" data-del="' + i + '">Hapus</button></div>';
     d.querySelector('.d').value = p.date || '';
     d.querySelector('.t').value = p.title || '';
