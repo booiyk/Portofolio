@@ -4,7 +4,7 @@
     {
       "date": "2026-12-02",
       "title": "Portofolio 3D Interaktif",
-      "for": "Portofolio",
+      "for": "Portofolio 3D",
       "kind": "Website, WebGL, 3D",
       "about": "Demo portofolio interaktif dengan objek simpul 3D berbasis WebGL. Mendukung rotasi dengan mouse, sentuhan, dan keyboard, zoom, pilihan warna, jeda animasi, serta tampilan responsif. Dibuat dengan HTML, CSS, dan JavaScript tanpa library eksternal; identitas dan dua karya di dalam demo masih berupa placeholder.",
       "url": "/portfolio-3d/",
@@ -337,7 +337,7 @@
       "for": "Maven Trading Group",
       "kind": "Certificate",
       "about": "Sertifikat Maven Trading Group — Funded Trader, lulus funding evaluation challenge (tanggal di sertifikat tidak tercantum; LinkedIn mencatat Jan 2026).",
-      "url": "/works/certificates/maven-funded-trader.png"
+      "url": "/works/certificates/maven-funded-trader.jpg"
     },
     {
       "date": "2026-02-04",
