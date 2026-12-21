@@ -7,7 +7,25 @@
       "for": "Portofolio",
       "kind": "Website, WebGL, 3D",
       "about": "Demo portofolio interaktif dengan objek simpul 3D berbasis WebGL. Mendukung rotasi dengan mouse, sentuhan, dan keyboard, zoom, pilihan warna, jeda animasi, serta tampilan responsif. Dibuat dengan HTML, CSS, dan JavaScript tanpa library eksternal; identitas dan dua karya di dalam demo masih berupa placeholder.",
-      "url": "/portfolio-3d/"
+      "url": "/portfolio-3d/",
+      "case": [
+        {
+          "heading": "Latar",
+          "text": "Eksperimen membuat portofolio dengan objek 3D yang bisa dimainkan langsung di browser, tanpa library seperti Three.js."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dibuat sendiri: desain, geometri dan shader WebGL, interaksi, dan pengujian."
+        },
+        {
+          "heading": "Keputusan desain",
+          "text": "Objek simpul bisa diputar dengan mouse, sentuhan, atau tombol panah, di-zoom, diganti warnanya, dan dijeda. Render berhenti saat objek di luar layar atau tab tidak aktif, dan rasio piksel dibatasi 2 agar ringan di HP. Putaran otomatis mati untuk pengguna yang memilih gerak minimal, dan ada objek CSS sebagai cadangan bila WebGL tidak tersedia."
+        },
+        {
+          "heading": "Hasil",
+          "text": "Semua geometri, shader, ilustrasi, dan ikon dibuat lokal tanpa aset pihak ketiga. Geometri diuji otomatis: normal, indeks, sambungan permukaan, dan batas resolusi. Profil dan dua proyek di dalam demo masih contoh."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
@@ -93,7 +111,25 @@
       "for": "Héritiers du Vide",
       "kind": "Website",
       "about": "Website toko fashion online Héritiers du Vide — pakaian, alas kaki, tas, aksesori, dan perhiasan.",
-      "url": "https://x-official.vercel.app/"
+      "url": "https://x-official.vercel.app/",
+      "case": [
+        {
+          "heading": "Latar",
+          "text": "Brand fashion konsep untuk latihan membangun toko online lengkap: katalog, keranjang, checkout, pelacakan pesanan, dan dashboard admin."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dibuat sendiri: desain toko, frontend, API, dan database."
+        },
+        {
+          "heading": "Keputusan desain",
+          "text": "Frontend tanpa build step, API di Vercel, data, media, dan akun di Supabase dengan row-level security. Stok direservasi 12 jam setelah pesanan dibuat; pembayaran transfer manual dengan unggah bukti yang dicocokkan admin. Alamat mengikuti wilayah Indonesia: kabupaten/kota menyesuaikan provinsi."
+        },
+        {
+          "heading": "Hasil",
+          "text": "Audit kode menemukan 12 masalah (3 tinggi, 8 sedang, 1 rendah) dan semuanya diperbaiki, termasuk pesanan ganda saat dua koneksi bersamaan. Verifikasi: 48 tes JavaScript, 45 pemeriksaan trigger PostgreSQL, dan 21 pemeriksaan integrasi SQL lulus."
+        }
+      ]
     },
     {
       "date": "2026-01-23",
@@ -101,7 +137,25 @@
       "for": "Studio Xryihs",
       "kind": "Ticket, Identity",
       "about": "Desain tiket Opening OldItsGold — tiket VVIP dan Everybody, IDR 50.000.",
-      "url": "/works/olditsgold-ticket.png"
+      "url": "/works/olditsgold-ticket.png",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual: tiket acara pembukaan fiktif OldItsGold dari Studio Xryihs, studio fiktif yang juga muncul di poster BASTARD."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Tiket dua bagian: badan putih dengan judul tebal dan pilihan kelas (Everybody atau VVIP), serta sobekan kuning dengan barcode dan QR code. Hitam, putih, dan satu aksen kuning membuat informasi penting cepat terbaca."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri: tipografi, layout, dan identitas acara."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Adobe Illustrator dan Adobe Photoshop."
+        }
+      ]
     },
     {
       "date": "2022-12-29",
@@ -135,7 +189,25 @@
       "for": "PARANOID INC.",
       "kind": "Poster, Art Direction",
       "about": "Poster PARANOID INC. — kupu-kupu dan bentuk wireframe 3D.",
-      "url": "/works/paranoid-butterfly.jpg"
+      "url": "/works/paranoid-butterfly.jpg",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual: poster untuk PARANOID INC., nama fiktif."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Kain wireframe putih melayang di atas latar foto biru gelap yang kabur dan bertekstur film, dengan kupu-kupu kecil dan teks penjelasan tentang Lepidoptera di bawahnya. Kontras antara bentuk digital dan makhluk hidup menjadi inti posternya."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri: art direction, olah foto, tipografi, dan layout."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Adobe Photoshop dan Adobe Illustrator."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
@@ -143,15 +215,43 @@
       "for": "STUDIO INBRAIN",
       "kind": "Identity, Poster",
       "about": "Identitas STUDIO INBRAIN — bentuk wireframe hijau neon di atas tekstur hitam.",
-      "url": "/works/studio-inbrain.jpg"
+      "url": "/works/studio-inbrain.jpg",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual: identitas dan poster untuk STUDIO INBRAIN, studio fiktif."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Bentuk wireframe hijau neon dengan nama studio miring di tengahnya, di atas latar hitam bertekstur cetak dan potongan teks bergaya mesin ketik. Label hijau di sudut (Vol .1, No .002) membuat poster terasa seperti bagian dari seri terbitan."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri: identitas, tipografi, tekstur, dan layout."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Adobe Photoshop dan Adobe Illustrator."
+        }
+      ]
     },
     {
       "date": "2022-01-01",
       "title": "EXTRAWELT",
-      "for": "Dachstock Bern",
-      "kind": "Poster",
-      "about": "Poster EXTRAWELT Live di Dachstock Bern, 11 Oktober 2013, 23.00.",
-      "url": "/works/extrawelt-poster.jpg"
+      "for": "Studi ulang",
+      "kind": "Poster, Studi ulang",
+      "about": "Studi ulang poster konser EXTRAWELT Live di Dachstock Bern (11 Oktober 2013), dibuat sebagai latihan tipografi. Bukan desain orisinal.",
+      "url": "/works/extrawelt-poster.jpg",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Latihan membuat ulang poster yang sudah ada untuk memahami cara kerja tipografinya. Poster aslinya untuk konser EXTRAWELT di Dachstock, Reitschule Bern, 2013."
+        },
+        {
+          "heading": "Yang dipelajari",
+          "text": "Huruf EXTRAWELT dilengkungkan membentuk pita yang berputar; bagian belakang pita terbalik sehingga terlihat seperti cermin. Informasi acara mengikuti kedua sisi pita, dengan satu warna mint di atas hitam."
+        }
+      ]
     },
     {
       "date": "2026-10-01",
