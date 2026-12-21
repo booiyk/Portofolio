@@ -15,7 +15,25 @@
       "for": "Google Card Review",
       "kind": "Website",
       "about": "Landing page premium bergaya Apple untuk Google Card Review — kartu NFC + QR code yang mengubah pelanggan jadi ulasan Google. Showcase scroll ter-pin dengan GSAP + ScrollTrigger + Lenis, routing rating 4-5 bintang ke Google Review dan 1-3 bintang ke WhatsApp. Tanpa framework atau build step.",
-      "url": "https://web-card-iota.vercel.app/"
+      "url": "https://web-card-iota.vercel.app/",
+      "case": [
+        {
+          "heading": "Latar",
+          "text": "Landing page untuk usaha sendiri: kartu NFC + QR code yang mengarahkan pelanggan langsung ke halaman ulasan Google."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dibuat sendiri: konsep, desain, animasi, dan pengembangan."
+        },
+        {
+          "heading": "Keputusan desain",
+          "text": "Gaya Apple: putih, abu terang, dan satu aksen biru. Section showcase di-pin dan berganti tahap mengikuti scroll (kartu berayun, HP mendekat, gelombang NFC, bintang menyala), lalu menunjukkan routing: rating 4–5 ke Google Review, 1–3 ke WhatsApp. Di bawah 941 px tahapnya jadi daftar statis, dan prefers-reduced-motion mematikan animasi."
+        },
+        {
+          "heading": "Hasil",
+          "text": "Hanya transform dan opacity yang dianimasikan. Setelah optimasi (CPU diperlambat 4×), elemen yang dijadikan layer GPU turun dari 118 ke 0 saat diam, dan frame terberat di mobile dari 49,8 ms ke 19,5 ms. Diuji 44 tes runtime dan pemeriksaan visual di 7 ukuran layar tanpa temuan."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
@@ -91,7 +109,25 @@
       "for": "Studio Xryihs",
       "kind": "Poster, Art Direction",
       "about": "Poster BASTARD dengan kupu-kupu biru — tipografi besar dan tekstur debu.",
-      "url": "/works/bastard-butterfly.jpg"
+      "url": "/works/bastard-butterfly.jpg",
+      "case": [
+        {
+          "heading": "Konteks",
+          "text": "Tugas kuliah Desain Komunikasi Visual: eksplorasi tipografi dalam format poster, dengan Studio Xryihs sebagai studio fiktif."
+        },
+        {
+          "heading": "Konsep",
+          "text": "Wordmark BASTARD dibuat kasar dan berbintik seperti semprotan cat, dikontraskan dengan spesimen huruf Hanson Bold yang bersih di panel putih. Kupu-kupu biru menjadi titik fokus dan menyambungkan kedua bagian, diperkuat teks vertikal “Butterfly x Bastard”."
+        },
+        {
+          "heading": "Peran",
+          "text": "Dikerjakan sendiri: tipografi, layout, olah foto, dan tekstur."
+        },
+        {
+          "heading": "Teknis",
+          "text": "Adobe Photoshop. Palet hitam, putih, dan cyan; percikan cyan menyebar di seluruh bidang dan menimpa panel putih agar poster terasa satu lapisan."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
