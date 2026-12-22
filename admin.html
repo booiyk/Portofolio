@@ -173,24 +173,35 @@
   });
 
   /* ---------- GitHub ---------- */
+  /* sha content.json saat dimuat: undefined = belum berhasil dimuat, null = file belum ada. */
+  let loadedSha;
   async function load() {
+    loadedSha = undefined;
     if (!cfg.token) { msg('Isi koneksi GitHub dulu.'); $('#conn').open = true; return; }
     msg('Memuat...');
     try {
       const r = await gh('content.json');
-      if (r.status === 404) { state = JSON.parse(JSON.stringify(DEFAULT)); renderForm(); msg('content.json belum ada, akan dibuat saat Simpan.'); return; }
+      if (r.status === 404) { loadedSha = null; state = JSON.parse(JSON.stringify(DEFAULT)); renderForm(); msg('content.json belum ada, akan dibuat saat Simpan.'); return; }
       if (!r.ok) { msg('Gagal memuat (' + r.status + '). Cek token dan nama repo.'); $('#conn').open = true; return; }
       const j = await r.json();
       state = Object.assign(JSON.parse(JSON.stringify(DEFAULT)), JSON.parse(b64utf8(j.content)));
+      loadedSha = j.sha;
       renderForm(); msg('Siap diedit.');
     } catch (e) { msg('Gagal memuat: ' + e.message); }
   }
 
   async function save() {
     if (!cfg.token) { msg('Isi koneksi GitHub dulu.'); $('#conn').open = true; return; }
+    if (loadedSha === undefined) { msg('Konten belum berhasil dimuat, jadi belum bisa disimpan. Cek koneksi GitHub, lalu muat ulang.'); return; }
     collect();
     $('#save').disabled = true;
+    const CONFLICT = 'Belum disimpan: content.json sudah berubah sejak halaman ini dibuka. Salin dulu perubahan Anda, muat ulang halaman, lalu edit lagi.';
     try {
+      msg('Memeriksa versi terbaru...');
+      const g2 = await gh('content.json');
+      if (!g2.ok && g2.status !== 404) throw new Error('Gagal memeriksa versi terbaru (' + g2.status + ').');
+      const latest = g2.ok ? (await g2.json()).sha : null;
+      if (latest !== loadedSha) throw new Error(CONFLICT);
       const file = $('#video').files[0];
       if (file) {
         msg('Mengunggah video...');
@@ -202,12 +213,12 @@
         $('#video').value = '';
       }
       msg('Menyimpan konten...');
-      const g2 = await gh('content.json');
-      const sha2 = g2.ok ? (await g2.json()).sha : undefined;
       const r2 = await gh('content.json', 'PUT', Object.assign({
         message: 'Update content', content: utf8b64(JSON.stringify(state, null, 2) + '\n'), branch: cfg.branch
-      }, sha2 ? { sha: sha2 } : {}));
+      }, loadedSha ? { sha: loadedSha } : {}));
+      if (r2.status === 409) throw new Error(CONFLICT);
       if (!r2.ok) throw new Error('Gagal (' + r2.status + '): ' + ((await r2.json()).message || ''));
+      loadedSha = (await r2.json()).content.sha;
       msg('Tersimpan. Situs update sekitar 1 menit.');
     } catch (e) { msg(e.message); }
     $('#save').disabled = false;
