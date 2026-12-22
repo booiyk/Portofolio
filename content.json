@@ -4,7 +4,7 @@
     {
       "date": "2026-12-02",
       "title": "Portofolio 3D Interaktif",
-      "for": "Portofolio",
+      "for": "Portofolio 3D",
       "kind": "Website, WebGL, 3D",
       "about": "Demo portofolio interaktif dengan objek simpul 3D berbasis WebGL. Mendukung rotasi dengan mouse, sentuhan, dan keyboard, zoom, pilihan warna, jeda animasi, serta tampilan responsif. Dibuat dengan HTML, CSS, dan JavaScript tanpa library eksternal; identitas dan dua karya di dalam demo masih berupa placeholder.",
       "url": "/portfolio-3d/",
@@ -32,12 +32,12 @@
       "title": "Google Card Review — Landing Page",
       "for": "Google Card Review",
       "kind": "Website",
-      "about": "Landing page premium bergaya Apple untuk Google Card Review — kartu NFC + QR code yang mengubah pelanggan jadi ulasan Google. Showcase scroll ter-pin dengan GSAP + ScrollTrigger + Lenis, routing rating 4-5 bintang ke Google Review dan 1-3 bintang ke WhatsApp. Tanpa framework atau build step.",
+      "about": "Landing page premium bergaya Apple untuk Google Card Review — kartu NFC + QR code yang mempermudah pelanggan memberi ulasan Google. Showcase scroll ter-pin dengan GSAP + ScrollTrigger + Lenis. Tanpa framework atau build step.",
       "url": "https://web-card-iota.vercel.app/",
       "case": [
         {
           "heading": "Latar",
-          "text": "Landing page untuk usaha sendiri: kartu NFC + QR code yang mengarahkan pelanggan langsung ke halaman ulasan Google."
+          "text": "Landing page untuk usaha sendiri: kartu NFC + QR code yang mempermudah pelanggan memberi ulasan Google."
         },
         {
           "heading": "Peran",
@@ -45,7 +45,7 @@
         },
         {
           "heading": "Keputusan desain",
-          "text": "Gaya Apple: putih, abu terang, dan satu aksen biru. Section showcase di-pin dan berganti tahap mengikuti scroll (kartu berayun, HP mendekat, gelombang NFC, bintang menyala), lalu menunjukkan routing: rating 4–5 ke Google Review, 1–3 ke WhatsApp. Di bawah 941 px tahapnya jadi daftar statis, dan prefers-reduced-motion mematikan animasi."
+          "text": "Gaya Apple: putih, abu terang, dan satu aksen biru. Section showcase di-pin dan berganti tahap mengikuti scroll (kartu berayun, HP mendekat, gelombang NFC, bintang menyala). Di bawah 941 px tahapnya jadi daftar statis, dan prefers-reduced-motion mematikan animasi."
         },
         {
           "heading": "Hasil",
@@ -127,9 +127,10 @@
         },
         {
           "heading": "Hasil",
-          "text": "Audit kode menemukan 12 masalah (3 tinggi, 8 sedang, 1 rendah) dan semuanya diperbaiki, termasuk pesanan ganda saat dua koneksi bersamaan. Verifikasi: 48 tes JavaScript, 45 pemeriksaan trigger PostgreSQL, dan 21 pemeriksaan integrasi SQL lulus."
+          "text": "Audit kode 7 Desember 2026 menemukan 12 masalah (3 tinggi, 8 sedang, 1 rendah), termasuk pesanan ganda saat dua koneksi bersamaan. Semuanya ditangani di kode dan SQL, lalu lulus 48 tes JavaScript, 45 pemeriksaan trigger PostgreSQL, dan 21 pemeriksaan integrasi SQL di lingkungan uji lokal. Checkout dengan database live belum diverifikasi."
         }
-      ]
+      ],
+      "embed": false
     },
     {
       "date": "2026-01-23",
@@ -337,7 +338,7 @@
       "for": "Maven Trading Group",
       "kind": "Certificate",
       "about": "Sertifikat Maven Trading Group — Funded Trader, lulus funding evaluation challenge (tanggal di sertifikat tidak tercantum; LinkedIn mencatat Jan 2026).",
-      "url": "/works/certificates/maven-funded-trader.png"
+      "url": "/works/certificates/maven-funded-trader.jpg"
     },
     {
       "date": "2026-02-04",

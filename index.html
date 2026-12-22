@@ -12,6 +12,11 @@
 <meta property="og:title" content="Adrian Fikri Fahrezi — Portfolio">
 <meta property="og:description" content="Portofolio Adrian Fikri Fahrezi — desain grafis, 3D, UI & web.">
 <meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://portofolio-tawny-three-79.vercel.app/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Adrian Fikri Fahrezi","url":"https://portofolio-tawny-three-79.vercel.app/","jobTitle":"Designer, 3D Artist","sameAs":["https://www.linkedin.com/in/adrianfikri/"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Catur Insan Cendekia"},"knowsAbout":["Desain grafis","Desain 3D","UI design","Web design"]}
+</script>
+<noscript><style>#loader { display:none !important; }</style></noscript>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,6 +63,12 @@
   header .archive-btn { justify-self:center; }
   header .info-btn { justify-self:end; }
   header button:hover, header a:hover { text-decoration:underline; }
+  /* Area sentuh minimal 24px tanpa menggeser tata letak. */
+  header a, header button, .hero-caption, .hero-contact, button.detail-link, table.archive th button,
+  .archive-foot a, .detail-top button, .info-close, .info-cols li button, #contact .contact-close {
+    padding-top:4px; padding-bottom:4px; margin-top:-4px;
+  }
+  .hero-caption, .hero-contact { margin-bottom:-4px; }
 
   /* ---------- Hero / featured carousel ---------- */
   #hero { position:fixed; inset:0; z-index:1; background:var(--so-black); overflow:hidden; cursor:pointer; }
@@ -93,7 +104,7 @@
     position:absolute; left:50%; bottom:calc(27px + env(safe-area-inset-bottom)); z-index:5;
     display:flex; gap:10px; transform:translateX(-50%); color:#fff; mix-blend-mode:difference;
   }
-  .hero-controls button { min-width:32px; padding:2px 5px; font-size:14px; line-height:1.2; }
+  .hero-controls button { min-width:32px; min-height:28px; padding:2px 5px; font-size:14px; line-height:1.2; }
   .hero-controls button:hover { text-decoration:underline; }
 
   /* ---------- Panels ---------- */
@@ -103,6 +114,10 @@
     -webkit-overflow-scrolling:touch;
   }
   .panel.open { display:block; }
+  .panel:focus { outline:none; }
+  .visually-hidden { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+  .noscript { position:fixed; left:0; right:0; bottom:0; z-index:50; background:var(--so-bone); color:#000; padding:16px 20px; font-size:16px; }
+  .noscript a { text-decoration:underline; }
   .panel .inner { width:100%; }
   #project.panel, #detail.panel { background:var(--so-black); color:var(--so-bone); }
   #contact.panel { background:var(--so-lime); color:#000; }
@@ -113,7 +128,7 @@
     line-height:1.05; padding:24px 32px 56px; text-transform:none; letter-spacing:-.02em;
   }
   .archive-intro button:hover { color:var(--so-blue); }
-  .archive-intro .all { font-size:.45em; vertical-align:middle; text-decoration:underline; }
+  .archive-intro .all { min-width:28px; min-height:28px; font-size:.45em; vertical-align:middle; text-decoration:underline; }
   .archive-wrap { padding:0 32px; }
   table.archive { width:100%; border-collapse:collapse; font-size:18px; line-height:1.4; font-weight:500; }
   table.archive th, table.archive td { text-align:left; padding:12px 12px; border-bottom:1px solid #3a382f; vertical-align:top; }
@@ -155,6 +170,7 @@
   .detail-media figcaption { font-size:14px; margin-top:10px; opacity:.75; }
   .detail-media a { border-bottom:1px solid currentColor; }
   .detail-media .open-link { margin-top:16px; font-size:16px; }
+  .detail-media .open-link a { display:inline-block; padding:4px 0; }
   .detail-media .open-link a:hover { color:#fff; }
   .detail-case { display:grid; grid-template-columns:1fr 1fr; gap:40px 64px; padding:24px 64px 32px; }
   .detail-case h3 { font-size:15px; font-weight:500; margin-bottom:10px; }
@@ -174,7 +190,7 @@
   .info-close { font-size:15px; font-weight:700; margin-bottom:48px; display:block; }
   .info-close:hover { text-decoration:underline; }
   .info-head { font-size:clamp(44px, 5.2vw, 84px); color:#fff; margin-bottom:40px; }
-  .info-sub { font-size:clamp(26px, 2.6vw, 40px); color:var(--so-yellow); margin-bottom:48px; }
+  .info-sub { font-size:clamp(26px, 2.6vw, 40px); color:#ffe066; margin-bottom:48px; }
   .info-block { border-top:1px solid #000; padding:20px 0 32px; }
   .info-block h3 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:14px; color:#000; font-weight:700; }
   .info-block p { font-size:19px; line-height:1.5; font-weight:500; color:#fff; white-space:pre-line; }
@@ -186,10 +202,11 @@
   .info-block a:hover { color:var(--so-yellow); border-color:var(--so-yellow); }
   .info-cta {
     display:inline-block; background:var(--so-blue); color:#000; font-weight:700;
-    padding:14px 28px; margin-top:8px; font-size:17px; border:0;
+    padding:14px 28px; font-size:17px; border:0;
   }
+  .info-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:8px; }
   .info-cta:hover { background:#fff; }
-  .info-block a.info-cv { border:0; margin-left:12px; background:#000; color:#fff; }
+  .info-block a.info-cv { border:0; background:#000; color:#fff; }
   .info-block a.info-cv:hover { background:#fff; color:#000; }
   .info-foot { margin-top:56px; border-top:1px solid #000; padding-top:24px; }
   .info-foot .display { font-size:clamp(30px, 3.4vw, 52px); color:#000; }
@@ -259,6 +276,7 @@
 </header>
 
 <main id="hero" aria-label="Featured work">
+  <h1 class="visually-hidden">Adrian Fikri Fahrezi — portofolio desain grafis, 3D, UI &amp; web</h1>
   <div id="slides"></div>
   <div class="hero-side" id="hero-side"></div>
   <button class="hero-caption" id="hero-caption" type="button"></button>
@@ -271,6 +289,7 @@
   <div class="hero-progress"><span id="hero-progress"></span></div>
 </main>
 
+<noscript><div class="noscript">Portofolio ini memerlukan JavaScript. Tanpa JavaScript, lihat <a href="/cv.pdf">CV (PDF)</a> atau hubungi <a href="mailto:booiyk1@gmail.com">booiyk1@gmail.com</a>.</div></noscript>
 <section class="panel" id="project" aria-label="Project Archive"><div class="inner"></div></section>
 <section class="panel" id="detail" aria-label="Detail"><div class="inner detail-inner"></div></section>
 <section class="panel" id="info" aria-label="Information"><div class="inner"></div></section>
@@ -318,6 +337,7 @@
     if (/^https?:/i.test(url)) { a.target = '_blank'; a.rel = 'noopener'; }
     return a;
   }
+  function isStudy(p) { return /studi ulang/i.test(p.kind || ''); }
   function yearOf(p) { return String(p.date || '').slice(0, 4); }
   /* Judul detail: jangan double kalau sudah diawali For (berlaku semua project). */
   function detailTitleLines(p) {
@@ -370,7 +390,7 @@
     const p = featuredProjects()[slideIndex];
     const cap = document.getElementById('hero-caption');
     cap.textContent = p ? detailTitleLines(p).join(' — ') : '';
-    cap.onclick = (e) => { e.stopPropagation(); if (p) showDetail(p); };
+    cap.onclick = (e) => { e.stopPropagation(); if (p) go(detailView(p), cap); };
     document.getElementById('hero-side').textContent = p ? (p.title || '') : '';
     const bar = document.getElementById('hero-progress');
     bar.classList.remove('run');
@@ -407,7 +427,7 @@
         const proj = document.createElement('td');
         const b = document.createElement('button');
         b.className = 'detail-link'; b.textContent = p.title || '';
-        b.addEventListener('click', () => showDetail(p));
+        b.addEventListener('click', () => go(detailView(p), b));
         proj.appendChild(b); tr.appendChild(proj);
         const k = document.createElement('td'); k.textContent = p.kind || ''; tr.appendChild(k);
         tbody.appendChild(tr);
@@ -447,7 +467,7 @@
     }
     return host;
   }
-  function renderArchive(list, desc) {
+  function renderArchive(list, desc, focusName) {
     const sorted = [...list].sort((a, b) => desc
       ? String(b.date).localeCompare(String(a.date))
       : String(a.date).localeCompare(String(b.date)));
@@ -456,11 +476,11 @@
     const intro = document.createElement('div');
     intro.className = 'archive-intro';
     const worksAll = currentProjects.filter(p => !isCert(p));
-    const clients = [...new Set(worksAll.map(p => (p['for'] || '').trim()).filter(Boolean))];
+    const clients = [...new Set(worksAll.filter(p => !isStudy(p)).map(p => (p['for'] || '').trim()).filter(Boolean))];
     clients.forEach((c, i) => {
       const b = document.createElement('button');
       b.textContent = c;
-      b.addEventListener('click', () => renderArchive(worksAll.filter(p => (p['for'] || '').trim() === c), true));
+      b.addEventListener('click', () => renderArchive(worksAll.filter(p => (p['for'] || '').trim() === c), true, c));
       intro.appendChild(b);
       if (i < clients.length - 1) intro.appendChild(document.createTextNode(', '));
     });
@@ -468,7 +488,7 @@
       intro.appendChild(document.createTextNode(' '));
       const all = document.createElement('button');
       all.className = 'all'; all.textContent = '(All)';
-      all.addEventListener('click', () => renderArchive(worksAll, true));
+      all.addEventListener('click', () => renderArchive(worksAll, true, clients[0]));
       intro.appendChild(all);
     }
     pl.appendChild(intro);
@@ -487,6 +507,8 @@
     right.textContent = '© 2021 – 26, All Rights Reserved.';
     foot.appendChild(left); foot.appendChild(right);
     pl.appendChild(foot);
+    /* Isi panel digambar ulang: kembalikan fokus ke filter yang dipilih. */
+    if (focusName) [...intro.querySelectorAll('button')].find(b => b.textContent === focusName)?.focus({ preventScroll: true });
   }
 
   /* ---------- Detail project ---------- */
@@ -496,9 +518,9 @@
     const top = document.createElement('div'); top.className = 'detail-top';
     const back = document.createElement('button');
     back.textContent = 'Adrian Fikri Fahrezi — ' + (p.title || '');
-    back.addEventListener('click', () => { closeAll(); openPanel('project'); });
+    back.addEventListener('click', () => go({ panel: 'project' }));
     const arch = document.createElement('button'); arch.textContent = 'Project Archive';
-    arch.addEventListener('click', () => { closeAll(); openPanel('project'); });
+    arch.addEventListener('click', () => go({ panel: 'project' }));
     top.appendChild(back); top.appendChild(arch); el.appendChild(top);
 
     const h = document.createElement('h1'); h.className = 'detail-title';
@@ -555,9 +577,17 @@
       open.appendChild(makeLink('Buka Sertifikat (PDF)', url));
       media.appendChild(open);
     } else if (url) {
-      const frame = document.createElement('iframe');
-      frame.src = url; frame.title = p.title || ''; frame.loading = 'lazy';
-      media.appendChild(frame);
+      /* embed:false = situsnya menolak iframe; tampilkan screenshot (preview) bila ada. */
+      const preview = safeUrl(p.preview);
+      if (preview) {
+        const fig = document.createElement('figure');
+        const img = document.createElement('img'); img.src = preview; img.alt = 'Tampilan website ' + (p.title || '');
+        fig.appendChild(img); media.appendChild(fig);
+      } else if (p.embed !== false) {
+        const frame = document.createElement('iframe');
+        frame.src = url; frame.title = p.title || ''; frame.loading = 'lazy';
+        media.appendChild(frame);
+      }
       const open = document.createElement('div'); open.className = 'open-link';
       open.appendChild(makeLink('Buka Website di tab baru', url));
       media.appendChild(open);
@@ -585,6 +615,8 @@
 
     closeAll();
     document.getElementById('detail').classList.add('open');
+    syncInert();
+    focusPanel('detail');
     document.getElementById('detail').scrollTop = 0;
     window.scrollTo(0, 0);
   }
@@ -596,13 +628,13 @@
     const split = document.createElement('div'); split.className = 'info-split';
     const left = document.createElement('div'); left.className = 'info-left';
     const v = document.createElement('video');
-    v.src = '/video.mp4'; v.setAttribute('aria-hidden', 'true'); v.autoplay = true; v.muted = true; v.loop = true; v.playsInline = true;
+    v.dataset.src = '/video.mp4'; v.preload = 'none'; v.setAttribute('aria-hidden', 'true'); v.muted = true; v.loop = true; v.playsInline = true;
     left.appendChild(v);
     split.appendChild(left);
     const right = document.createElement('div'); right.className = 'info-right';
     const close = document.createElement('button');
     close.className = 'info-close'; close.textContent = 'Close';
-    close.addEventListener('click', closeAll);
+    close.addEventListener('click', closeByUser);
     right.appendChild(close);
     const head = document.createElement('div');
     head.className = 'info-head';
@@ -626,17 +658,16 @@
     right.appendChild(tools);
 
     const clients = document.createElement('div'); clients.className = 'info-block';
-    clients.innerHTML = '<h3>Selected Clients & Work</h3>';
+    clients.innerHTML = '<h3>Selected Work</h3>';
     const cols = document.createElement('div'); cols.className = 'info-cols';
     const ul = document.createElement('ul');
-    [...new Set(currentProjects.filter(p => !isCert(p)).map(p => (p['for'] || '').trim()).filter(Boolean))].forEach(name => {
+    [...new Set(currentProjects.filter(p => !isCert(p) && !isStudy(p)).map(p => (p['for'] || '').trim()).filter(Boolean))].forEach(name => {
       const li = document.createElement('li');
       const b = document.createElement('button');
       b.textContent = name;
       b.addEventListener('click', () => {
-        closeAll();
         renderArchive(currentProjects.filter(p => !isCert(p) && (p['for'] || '').trim() === name), true);
-        openPanel('project');
+        go({ panel: 'project' });
       });
       li.appendChild(b); ul.appendChild(li);
     });
@@ -654,15 +685,16 @@
     const cp = document.createElement('p');
     cp.textContent = 'Untuk kerja sama, proyek desain, atau pertanyaan — hubungi lewat email atau WhatsApp.';
     contact.appendChild(cp);
-    contact.appendChild(document.createElement('br'));
     const cta = document.createElement('button');
     cta.className = 'info-cta'; cta.textContent = 'Contact Us';
-    cta.addEventListener('click', () => { closeAll(); openPanel('contact'); });
-    contact.appendChild(cta);
+    cta.addEventListener('click', () => go({ panel: 'contact' }));
+    const actions = document.createElement('div'); actions.className = 'info-actions';
+    actions.appendChild(cta);
     const cv = document.createElement('a');
     cv.className = 'info-cta info-cv'; cv.href = '/cv.pdf'; cv.textContent = 'Download CV (PDF)';
     cv.setAttribute('download', 'CV-Adrian-Fikri-Fahrezi.pdf');
-    contact.appendChild(cv);
+    actions.appendChild(cv);
+    contact.appendChild(actions);
     right.appendChild(contact);
 
     const foot = document.createElement('div'); foot.className = 'info-foot';
@@ -679,7 +711,7 @@
     el.textContent = '';
     const close = document.createElement('button');
     close.className = 'contact-close'; close.textContent = 'Close';
-    close.addEventListener('click', closeAll);
+    close.addEventListener('click', closeByUser);
     el.appendChild(close);
     const h = document.createElement('h2'); h.className = 'display'; h.textContent = 'Contact';
     el.appendChild(h);
@@ -701,32 +733,93 @@
     document.title = name;
     currentProjects = [...(c.projects || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));
     buildSlides();
-    renderArchive(currentProjects, true);
+    renderArchive(currentProjects.filter(p => !isCert(p)), true);
     renderInfo(c);
     renderContact(c);
+    /* Muat ulang halaman: buka lagi tampilan terakhir. */
+    if (history.state?.view) applyView(history.state.view);
   }
 
   /* ---------- Panel ---------- */
   const panels = document.querySelectorAll('.panel');
   const triggers = document.querySelectorAll('[data-open]');
+  function syncInert() {
+    document.getElementById('hero').inert = !!document.querySelector('.panel.open');
+  }
+  function focusPanel(id) {
+    const p = document.getElementById(id);
+    if (!p.hasAttribute('tabindex')) p.setAttribute('tabindex', '-1');
+    p.focus({ preventScroll: true });
+  }
+  function infoVideo(play) {
+    const v = document.querySelector('#info video');
+    if (!v) return;
+    if (!play) { v.pause(); return; }
+    if (!v.getAttribute('src')) v.src = v.dataset.src;
+    if (!reducedMotion.matches) v.play().catch(() => {});
+  }
   function openPanel(id) {
     document.getElementById(id).classList.add('open');
     triggers.forEach(t => t.setAttribute('aria-expanded', String(t.dataset.open === id)));
+    syncInert();
+    if (id === 'info') infoVideo(true);
+    focusPanel(id);
   }
   function closeAll() {
     panels.forEach(p => p.classList.remove('open'));
     triggers.forEach(t => t.setAttribute('aria-expanded', 'false'));
+    syncInert();
+    infoVideo(false);
   }
+
+  /* ---------- Navigasi: tombol Back berpindah antar tampilan, alamat halaman tetap ---------- */
+  let homeOpener = null;     // tombol di halaman utama yang membuka panel
+  let archiveOpener = null;  // baris arsip yang membuka detail
+  let archiveScroll = 0;
+  function detailView(p) { return { panel: 'detail', title: p.title, date: p.date }; }
+  function applyView(view) {
+    if (view?.panel === 'detail') {
+      const p = currentProjects.find(x => x.title === view.title && x.date === view.date);
+      if (p) { showDetail(p); return; }
+      view = { panel: 'project' };
+    }
+    closeAll();
+    if (view) openPanel(view.panel);
+  }
+  function go(view, opener) {
+    const open = document.querySelector('.panel.open');
+    if (opener && (!open || opener.closest('header'))) homeOpener = opener;
+    if (open?.id === 'project') {
+      archiveScroll = open.scrollTop;
+      archiveOpener = opener?.closest('#project') ? opener : null;
+    }
+    history.pushState({ view }, '');
+    applyView(view);
+  }
+  /* Tutup oleh pengguna: kembalikan fokus ke tombol yang membuka panel. */
+  function closeByUser() {
+    if (!document.querySelector('.panel.open')) return;
+    history.pushState({ view: null }, '');
+    closeAll();
+    homeOpener?.focus({ preventScroll: true });
+  }
+  window.addEventListener('popstate', e => {
+    const view = e.state?.view || null;
+    applyView(view);
+    if (!view) homeOpener?.focus({ preventScroll: true });
+    if (view?.panel === 'project') {
+      document.getElementById('project').scrollTop = archiveScroll;
+      if (archiveOpener?.isConnected) archiveOpener.focus({ preventScroll: true });
+    }
+  });
   triggers.forEach(t => t.addEventListener('click', (e) => {
     e.stopPropagation();
-    const target = document.getElementById(t.dataset.open);
-    const wasOpen = target.classList.contains('open');
-    closeAll();
-    if (!wasOpen) openPanel(t.dataset.open);
+    if (document.getElementById(t.dataset.open).classList.contains('open')) closeByUser();
+    else go({ panel: t.dataset.open }, t);
   }));
-  document.querySelector('[data-close]').addEventListener('click', e => { e.preventDefault(); closeAll(); });
+  document.querySelector('[data-close]').addEventListener('click', e => { e.preventDefault(); closeByUser(); });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeAll();
+    if (e.key === 'Escape') closeByUser();
     const target = e.target;
     const canControlCarousel = !document.querySelector('.panel.open')
       && !target?.closest?.('button, a, input, textarea, select, video, audio, iframe, [contenteditable="true"]');
@@ -746,7 +839,7 @@
     .then(render);
 
   window.addEventListener('load', () => {
-    setTimeout(() => document.getElementById('loader').classList.add('done'), 600);
+    setTimeout(() => document.getElementById('loader').classList.add('done'), 150);
   });
   setTimeout(() => document.getElementById('loader').classList.add('done'), 2500);
 </script>

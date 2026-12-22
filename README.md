@@ -30,6 +30,7 @@ Lalu buka http://127.0.0.1:5173. Gunakan server HTTP, bukan `file://`, karena `c
 
 4. Kolom opsional:
    - `case`: studi kasus, berupa daftar `{ "heading": "...", "text": "..." }`, tampil di bawah media.
+   - `embed`: isi `false` untuk website yang menolak ditampilkan dalam iframe. `preview` berisi path screenshot penggantinya, misalnya `/works/nama.jpg`.
    - `gallery`: beberapa gambar dalam satu entri, berupa daftar `{ "url": "/works/...", "caption": "..." }`, tampil sebagai grid (dipakai untuk sertifikat FundingPips).
 
 Format yang didukung di detail karya: `.jpg`, `.jpeg`, `.png`, `.gif`, `.webp`, `.mp4`, `.pdf`, atau tautan website (tampil sebagai iframe).

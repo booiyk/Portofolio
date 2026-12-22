@@ -480,3 +480,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--lime); outline-
   .topbar .actions .btn:not(.btn-primary) { display: inline-flex; }
   .form-grid > .full { grid-column: 1 / -1; }
 }
+.home-link { display: inline-block; margin: 0 0 14px; font-size: 13px; line-height: 24px; color: var(--muted); }
+.home-link:hover { text-decoration: underline; }
+@media (max-width: 590px) { .home-link { margin: 10px 0 6px; } }
